@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/academy-learning/clientlibs"/>
+    <filter root="/apps/academy-learning/components"/>
+    <filter root="/apps/academy-learning/i18n"/>
+    <filter root="/apps/academy-learning/templates"/>
+</workspaceFilter>

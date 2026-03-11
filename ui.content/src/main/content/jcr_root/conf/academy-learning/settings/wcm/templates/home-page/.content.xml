@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Template">
+    <jcr:content
+        cq:templateType="/conf/academy-learning/settings/wcm/template-types/page"
+        jcr:description="Academy Learning Page Template"
+        jcr:primaryType="cq:PageContent"
+        sling:resourceType="academy-learning/components/structure/page"
+        jcr:title="Academy Learning template"
+        status="enabled" /> 
+    
+    </jcr:root>
